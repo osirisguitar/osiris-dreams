@@ -29,8 +29,8 @@ export const SomePromo = ({
       <div className='flex items-center mb-2 h-12'>
         <Image
           src={logo}
-          alt='{heading}'
-          className=''
+          alt={heading}
+          className='h-[50px] w-[50px] object-contain'
           width={50}
           height={50}
           priority

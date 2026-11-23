@@ -34,20 +34,29 @@ export default function Songs() {
         </Link>
       </div>{' '}
       <Heading text='Albums' style='h1' />
-      <Heading text='Alterverse' style='h2' css='pt-5' />
+      <Link href='/albums/alterverse' className='hover:opacity-80'>
+        <Heading text='Alterverse' style='h2' css='pt-5' />
+      </Link>
       <Album
         songs={Object.values(songsAndAlbums).filter(
           (song) => song.albumCover === 'alterverse',
         )}
         albumName='alterverse'
+        albumTitle='Alterverse'
         onPlay={playSong}
       ></Album>
-      <Heading text='The Cybergenix Conspiracy' style='h2' css='pt-5' />
+      <Link
+        href='/albums/the-cybergenix-conspiracy'
+        className='hover:opacity-80'
+      >
+        <Heading text='The Cybergenix Conspiracy' style='h2' css='pt-5' />
+      </Link>
       <Album
         songs={Object.values(songsAndAlbums).filter(
           (song) => song.albumCover === 'the-cybergenix-conspiracy',
         )}
         albumName='the-cybergenix-conspiracy'
+        albumTitle='The Cybergenix Conspiracy'
         onPlay={playSong}
       ></Album>
       <Heading text='Singles' style='h1' css='pt-7' />

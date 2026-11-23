@@ -18,7 +18,6 @@ export default async function RootLayout({
 }) {
   return (
     <html lang='en'>
-      <head></head>
       <MainLayout>
         {children}
         <Suspense fallback={null}>

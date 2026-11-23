@@ -2,6 +2,7 @@
 import { Navigation } from './navigation'
 import { Signup } from './signup'
 import { Player } from './player'
+import { MadeByHumans } from './madeByHumans'
 import { useEffect, useMemo, useState } from 'react'
 import { PlayerContext } from './playerContext'
 import { songsAndAlbums } from '../data/songsAndAlbums'
@@ -29,6 +30,7 @@ export const MainLayout = ({ children }: { children: React.ReactNode }) => {
 
   return (
     <body className={inter.className}>
+      <MadeByHumans />
       {!currentPath?.startsWith('/songs/') &&
         !currentPath?.startsWith('/campaign') && (
           <video

@@ -15,7 +15,6 @@ import 'swiper/css/pagination'
 import 'swiper/css/autoplay'
 import { EffectCoverflow, Autoplay } from 'swiper/modules'
 import { Song } from './common/types'
-import { Countdown } from './components/countdown'
 import { TrackList } from './components/trackList'
 
 export default function Home() {
@@ -66,18 +65,20 @@ export default function Home() {
         css='lg:pt-[50px]'
       />
       <div className='flex gap-4 border-solid p-3 border-2 border-green-400'>
-        <Image
-          src={
-            '/' +
-            songsAndAlbums['age-of-anomalies'].albumCover +
-            '-album-cover.png'
-          }
-          alt='{name}'
-          priority
-          className='h-[400px] max-lg:hidden'
-          width={400}
-          height={400}
-        />
+        <Link href='/albums/alterverse' className='shrink-0 max-lg:hidden'>
+          <Image
+            src={
+              '/' +
+              songsAndAlbums['age-of-anomalies'].albumCover +
+              '-album-cover.png'
+            }
+            alt='Alterverse album cover'
+            priority
+            className='h-[400px] w-[400px]'
+            width={400}
+            height={400}
+          />
+        </Link>
 
         <TrackList
           songs={Object.values(songsAndAlbums).filter(

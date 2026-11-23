@@ -52,8 +52,9 @@ export const TrackList = ({
                         <Image
                           alt={serviceName}
                           src={'/' + serviceName + '-icon.svg'}
-                          height='35'
-                          width='35'
+                          height={35}
+                          width={35}
+                          className='h-[35px] w-[35px] object-contain'
                         />
                       </Link>
                     </td>
