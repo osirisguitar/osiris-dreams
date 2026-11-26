@@ -38,7 +38,7 @@ export default function Home() {
           <Image
             src='/osiris-dreams-logo.png'
             alt='OSIRIS DREAMS'
-            className='drop-shadow-sm p-3  pt-[65px] md:pt-3'
+            className='drop-shadow-sm p-3 pt-[65px] md:pt-3'
             style={{ filter: 'drop-shadow(5px 5px 10px #000000)' }}
             width={400}
             height={350}
@@ -49,11 +49,40 @@ export default function Home() {
 
       <Heading text='Cinematic Synthwave from Sweden' style='h2' />
 
+      <Heading
+        id='start-here'
+        text='Start here'
+        style='h1'
+        css='lg:pt-[50px]'
+      />
+
+      <div className='font-[pocket-calculator] uppercase text-green-300 flex justify-center w-[90%] max-w-[800px] text-xl md:text-3xl'>
+        <Link
+          href='https://open.spotify.com/playlist/4kdun6K9M85drTaCFFyRiF'
+          className='flex items-center min-w-0 break-words'
+          target='_blank'
+          onClick={() => {
+            push(['trackEvent', 'service', 'spotify'])
+          }}
+        >
+          <Image
+            alt='spotify'
+            src={'/spotify-icon.svg'}
+            width={40}
+            height={40}
+            className='w-[40px] h-auto shrink-0 song-promo-service-icon mr-4'
+          />
+          <span className='min-w-0'>
+            This is OSIRIS DREAMS - curated Spotify playlist
+          </span>
+        </Link>
+      </div>
+
       <div className='relative w-[90%] max-w-[800px] h-0 pb-[min(50.625%,450px)] mt-5'>
         <iframe
           className='absolute top-0 left-0 w-full h-full'
-          src='https://www.youtube.com/embed/su3j1V_50Wc?mute=1&autoplay=1'
-          allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture'
+          src='https://www.youtube.com/embed/su3j1V_50Wc'
+          allow='accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture'
           allowFullScreen
         ></iframe>
       </div>
@@ -203,14 +232,14 @@ export default function Home() {
           link='https://instagram.com/osirisdreams'
         />
         <SomePromo
-          logo='/instagram-icon.svg'
+          logo='/threads-icon.svg'
           heading='Threads'
           body="Let's talk!"
           link='https://threads.net/osirisdreams'
         />
         <SomePromo
           logo='/mastodon-icon.svg'
-          heading='Threads'
+          heading='Mastodon'
           body="Let's talk!"
           link='https://mastodon.nu/@osiris'
         />

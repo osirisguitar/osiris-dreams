@@ -34,7 +34,7 @@ export default function Bio() {
           />
           <p>
             Under the name OSIRIS DREAMS Swede Anders Norrback Bornholm is
-            creating cinematic synthwave inspired by the music heard in is
+            creating cinematic synthwave inspired by the music heard in his
             childhood in the late 70s and early 80s. Growing up in that period
             in Sweden meant swearing a virtual blood oath to belong to one of
             two irreconcilable tribes: metalheads or synth fans. Anders, of
