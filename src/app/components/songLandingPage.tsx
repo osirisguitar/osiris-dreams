@@ -143,7 +143,7 @@ export const SongLandingPage = ({ song }: { song: Song }) => {
                 >
                   <Image
                     src={'/' + serviceName.toLowerCase() + '-icon.svg'}
-                    alt='{heading}'
+                    alt={serviceName}
                     className=''
                     width={50}
                     height={50}

@@ -1,7 +1,6 @@
 'use client'
 import Image from 'next/image'
 import { Heading } from '../components/heading'
-import { useEffect } from 'react'
 import { TextBox } from '../components/textBox'
 import Link from 'next/link'
 
@@ -26,7 +25,7 @@ export default function Bio() {
           <Heading style='h1' text='Biography' />
           <Image
             src={'/osiris-dreams-anders-norrback-bornholm.jpg'}
-            alt='{name}'
+            alt='OSIRIS DREAMS - Anders Norrback Bornholm'
             className='float-left mr-5 mb-5'
             priority
             width={170}
@@ -67,9 +66,9 @@ export default function Bio() {
             The cinematic experience is closely tied to strong visuals.
             Increasingly the OSIRIS DREAMS songs come with more elaborate music
             videos, capturing the retrofuturistic nature of the music. A good
-            example is the The Cybergenix Conspiracy EP, a soundtrack to a
-            fictional 80s action/sci fi blockbuster where the music videos for
-            each of the four songs tell the story of the movie.
+            example is The Cybergenix Conspiracy EP, a soundtrack to a fictional
+            80s action/sci fi blockbuster where the music videos for each of the
+            four songs tell the story of the movie.
           </p>
           <blockquote className='italic m-4'>
             &quot;The songs are all made to stand on their own, but I think the

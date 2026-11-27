@@ -39,7 +39,7 @@ export default function Cybergenix() {
             songsAndAlbums['biomechanoid-prototype'].albumCover +
             '-album-cover.png'
           }
-          alt='{name}'
+          alt='The Cybergenix Conspiracy'
           priority
           className='h-[400px] max-lg:hidden'
           width={400}

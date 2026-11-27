@@ -39,7 +39,7 @@ export default function Alterverse() {
             songsAndAlbums['age-of-anomalies'].albumCover +
             '-album-cover.png'
           }
-          alt='{name}'
+          alt='Alterverse'
           priority
           className='h-[400px] max-lg:hidden'
           width={400}

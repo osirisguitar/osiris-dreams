@@ -25,7 +25,7 @@ export const SongPromo = ({
             <div className='relative top-0 left-0'>
               <Image
                 src={'/' + (song.albumCover ?? song.id) + '-album-cover.png'}
-                alt='{name}'
+                alt={song.name}
                 className='w-full h-auto object-cover object-center relative top-0 left-0'
                 priority
                 width={300}

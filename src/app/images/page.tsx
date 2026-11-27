@@ -22,7 +22,7 @@ export default function Images() {
       </div>
       <Heading style='h1' text='Images' />
       <div className='font-mono p-4'>
-        All rights reservered{' '}
+        All rights reserved{' '}
         <Link href='/#contact'>Anders Norrback Bornholm</Link>. All use of
         assets must be approved.
       </div>

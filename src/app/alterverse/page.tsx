@@ -26,7 +26,7 @@ export default function Alterverse() {
           <Heading style='h1' text='Alterverse' />
           <Image
             src={'/osiris-dreams-anders-norrback-bornholm.jpg'}
-            alt='{name}'
+            alt='OSIRIS DREAMS - Anders Norrback Bornholm'
             className='float-left mr-5 mb-5'
             priority
             width={170}
