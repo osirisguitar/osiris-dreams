@@ -21,7 +21,7 @@ export const songsAndAlbums: Record<string, Song> = {
       },
       bandcamp: {
         url: 'https://osirisdreams.bandcamp.com/track/age-of-anomalies',
-        linkText: 'Buy or stream on BandCamp >',
+        linkText: 'Buy or stream on Bandcamp >',
       },
       applemusic: {
         url: 'https://music.apple.com/us/album/age-of-anomalies/1868438504?app=music',
@@ -53,7 +53,7 @@ export const songsAndAlbums: Record<string, Song> = {
       },
       bandcamp: {
         url: 'https://osirisdreams.bandcamp.com/track/ghost-pod',
-        linkText: 'Buy or stream on BandCamp >',
+        linkText: 'Buy or stream on Bandcamp >',
       },
       applemusic: {
         url: 'https://music.apple.com/us/album/ghost-pod/1868438504?app=music',
@@ -85,7 +85,7 @@ export const songsAndAlbums: Record<string, Song> = {
       },
       bandcamp: {
         url: 'https://osirisdreams.bandcamp.com/track/hyper-probe',
-        linkText: 'Buy or stream on BandCamp >',
+        linkText: 'Buy or stream on Bandcamp >',
       },
       applemusic: {
         url: 'https://music.apple.com/us/album/hyper-probe/1868438504?app=music',
@@ -117,7 +117,7 @@ export const songsAndAlbums: Record<string, Song> = {
       },
       bandcamp: {
         url: 'https://osirisdreams.bandcamp.com/track/interrupt-sequence',
-        linkText: 'Buy or stream on BandCamp >',
+        linkText: 'Buy or stream on Bandcamp >',
       },
       applemusic: {
         url: 'https://music.apple.com/us/album/interrupt-sequence/1868438504?app=music',
@@ -149,7 +149,7 @@ export const songsAndAlbums: Record<string, Song> = {
       },
       bandcamp: {
         url: 'https://osirisdreams.bandcamp.com/track/requiem-pro-phasmata',
-        linkText: 'Buy or stream on BandCamp >',
+        linkText: 'Buy or stream on Bandcamp >',
       },
       applemusic: {
         url: 'https://music.apple.com/us/album/requiem-pro-phantasma/1868438504?app=music',
@@ -181,7 +181,7 @@ export const songsAndAlbums: Record<string, Song> = {
       },
       bandcamp: {
         url: 'https://osirisdreams.bandcamp.com/track/smokescreen',
-        linkText: 'Buy or stream on BandCamp >',
+        linkText: 'Buy or stream on Bandcamp >',
       },
       applemusic: {
         url: 'https://music.apple.com/us/album/smokescreen/1868438504?app=music',
@@ -213,7 +213,7 @@ export const songsAndAlbums: Record<string, Song> = {
       },
       bandcamp: {
         url: 'https://osirisdreams.bandcamp.com/track/revelation-protocol',
-        linkText: 'Buy or stream on BandCamp >',
+        linkText: 'Buy or stream on Bandcamp >',
       },
       applemusic: {
         url: 'https://music.apple.com/us/album/revelation-protocol/1868438504?app=music',
@@ -245,7 +245,7 @@ export const songsAndAlbums: Record<string, Song> = {
       },
       bandcamp: {
         url: 'https://osirisdreams.bandcamp.com/track/disassembly',
-        linkText: 'Buy or stream on BandCamp >',
+        linkText: 'Buy or stream on Bandcamp >',
       },
       applemusic: {
         url: 'https://music.apple.com/us/album/disassembly/1868438504?app=music',
@@ -277,7 +277,7 @@ export const songsAndAlbums: Record<string, Song> = {
       },
       bandcamp: {
         url: 'https://osirisdreams.bandcamp.com/track/vortex-beach',
-        linkText: 'Buy or stream on BandCamp >',
+        linkText: 'Buy or stream on Bandcamp >',
       },
       applemusic: {
         url: 'https://music.apple.com/us/album/vortex-beach/1868438504?app=music',
@@ -309,7 +309,7 @@ export const songsAndAlbums: Record<string, Song> = {
       },
       bandcamp: {
         url: 'https://osirisdreams.bandcamp.com/track/ghost-testimony',
-        linkText: 'Buy or stream on BandCamp >',
+        linkText: 'Buy or stream on Bandcamp >',
       },
       applemusic: {
         url: 'https://music.apple.com/us/album/ghost-testimony/1868438504?app=music',
@@ -332,7 +332,7 @@ export const songsAndAlbums: Record<string, Song> = {
       },
       bandcamp: {
         url: 'https://osirisdreams.bandcamp.com/track/the-encounter',
-        linkText: 'Buy or stream on BandCamp >',
+        linkText: 'Buy or stream on Bandcamp >',
       },
       subvert: {
         url: 'https://www.subvert.fm/osiris-dreams/tracks/the-encounter',
@@ -363,7 +363,7 @@ export const songsAndAlbums: Record<string, Song> = {
       },
       bandcamp: {
         url: 'https://osirisdreams.bandcamp.com/track/dark-city',
-        linkText: 'Buy or stream on BandCamp >',
+        linkText: 'Buy or stream on Bandcamp >',
       },
       subvert: {
         url: 'https://www.subvert.fm/osiris-dreams/tracks/dark-city',
@@ -406,7 +406,7 @@ export const songsAndAlbums: Record<string, Song> = {
       },
       bandcamp: {
         url: 'https://osirisdreams.bandcamp.com/track/hyper-dimensional-racing',
-        linkText: 'Buy or stream on BandCamp >',
+        linkText: 'Buy or stream on Bandcamp >',
       },
       applemusic: {
         url: 'https://music.apple.com/us/album/hyper-dimensional-racing-single/1762564284?app=music',
@@ -437,7 +437,7 @@ export const songsAndAlbums: Record<string, Song> = {
       },
       bandcamp: {
         url: 'https://osirisdreams.bandcamp.com/track/driving-alone',
-        linkText: 'Buy or stream on BandCamp >',
+        linkText: 'Buy or stream on Bandcamp >',
       },
       applemusic: {
         url: 'https://music.apple.com/us/album/driving-alone/1661704156?app=music',
@@ -478,7 +478,7 @@ export const songsAndAlbums: Record<string, Song> = {
       },
       bandcamp: {
         url: 'https://osirisdreams.bandcamp.com/track/biomechanoid-prototype',
-        linkText: 'Buy or stream on BandCamp >',
+        linkText: 'Buy or stream on Bandcamp >',
       },
       applemusic: {
         url: 'https://music.apple.com/us/album/biomechanoid-prototype/1740412260?i=1740412261&app=music',
@@ -515,7 +515,7 @@ export const songsAndAlbums: Record<string, Song> = {
       },
       bandcamp: {
         url: 'https://osirisdreams.bandcamp.com/track/emerging-sentience',
-        linkText: 'Buy or stream on BandCamp >',
+        linkText: 'Buy or stream on Bandcamp >',
       },
       applemusic: {
         url: 'https://music.apple.com/us/album/emerging-sentience/1740412260?i=1740412262&app=music',
@@ -552,7 +552,7 @@ export const songsAndAlbums: Record<string, Song> = {
       },
       bandcamp: {
         url: 'https://osirisdreams.bandcamp.com/track/emerging-sentience',
-        linkText: 'Buy or stream on BandCamp >',
+        linkText: 'Buy or stream on Bandcamp >',
       },
       applemusic: {
         url: 'https://music.apple.com/us/album/escape-from-cybergenix/1740412260?i=1740412263&app=music',
@@ -589,7 +589,7 @@ export const songsAndAlbums: Record<string, Song> = {
       },
       bandcamp: {
         url: 'https://osirisdreams.bandcamp.com/track/sanctuary-cover-up',
-        linkText: 'Buy or stream on BandCamp >',
+        linkText: 'Buy or stream on Bandcamp >',
       },
       applemusic: {
         url: 'https://music.apple.com/us/album/sanctuary-cover-up/1740412260?i=1740412264&app=music',
@@ -616,7 +616,7 @@ export const songsAndAlbums: Record<string, Song> = {
       },
       bandcamp: {
         url: 'https://osirisdreams.bandcamp.com/track/skiing-on-the-moon',
-        linkText: 'Buy or stream on BandCamp >',
+        linkText: 'Buy or stream on Bandcamp >',
       },
       subvert: {
         url: 'https://www.subvert.fm/osiris-dreams/tracks/skiing-on-the-moon',
@@ -655,7 +655,7 @@ export const songsAndAlbums: Record<string, Song> = {
       },
       bandcamp: {
         url: 'https://osirisdreams.bandcamp.com/track/3-am-6502-debugging',
-        linkText: 'Buy or stream on BandCamp >',
+        linkText: 'Buy or stream on Bandcamp >',
       },
       applemusic: {
         url: 'https://music.apple.com/us/album/3-am-6502-debugging-single/1700141452?app=music',
@@ -682,7 +682,7 @@ export const songsAndAlbums: Record<string, Song> = {
       },
       bandcamp: {
         url: 'https://osirisdreams.bandcamp.com/track/light-cycle-arena',
-        linkText: 'Buy or stream on BandCamp >',
+        linkText: 'Buy or stream on Bandcamp >',
       },
       applemusic: {
         url: 'https://music.apple.com/us/album/light-cycle-arena-single/1680362586?app=music',
@@ -713,7 +713,7 @@ export const songsAndAlbums: Record<string, Song> = {
       },
       bandcamp: {
         url: 'https://osirisdreams.bandcamp.com/track/hyperspace-sunday-cruise',
-        linkText: 'Buy or stream on BandCamp >',
+        linkText: 'Buy or stream on Bandcamp >',
       },
       applemusic: {
         url: 'https://music.apple.com/us/album/hyperspace-sunday-cruise-single/1656225285?app=itunes',
