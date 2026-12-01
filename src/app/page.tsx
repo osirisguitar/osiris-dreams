@@ -166,14 +166,14 @@ export default function Home() {
         <SomePromo
           logo='/spotify-icon.svg'
           heading='Spotify'
-          body='Song streaming'
-          link='https://open.spotify.com/album/1U3Z3BgAIBxUi39Fo6R0A7?si=_1loYBKGTVyGZ6iXxeHCag'
+          body='Song streaming - follow me!'
+          link='https://open.spotify.com/artist/0WyMlVGSisImMQOxmsnsl4'
         />
         <SomePromo
           logo='/youtube-icon.svg'
           heading='YouTube'
-          body='Songs with music videos'
-          link='https://www.youtube.com/watch?v=lriT9Y8kqTg&list=PLQGymPL65les27MBwkLn1XTK2rz4U-fxE&index=1'
+          body='Songs with music videos - subscribe!'
+          link='https://www.youtube.com/@osiris-dreams?sub_confirmation=1'
         />
         <SomePromo
           logo='/bandcamp-icon.svg'
