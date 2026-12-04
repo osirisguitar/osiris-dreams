@@ -4,7 +4,7 @@ import { SomePromo } from './components/somePromo'
 import { SongPromo } from './components/songPromo'
 import { Heading } from './components/heading'
 import { useContext } from 'react'
-import { songsAndAlbums } from './data/songsAndAlbums'
+import { playlist, songsAndAlbums } from './data/songsAndAlbums'
 import { PlayerContext } from './components/playerContext'
 import { push } from '@socialgouv/matomo-next'
 import Link from 'next/link'
@@ -136,22 +136,20 @@ export default function Home() {
           modules={[EffectCoverflow, Autoplay]}
           className='mySwiper z-0'
         >
-          {songsAndAlbums &&
-            Object.keys(songsAndAlbums).map((songName) => {
-              const song = songsAndAlbums[songName]
-              return (
-                <SwiperSlide
-                  key={song.id}
-                  style={{
-                    width: '80vw',
-                    maxWidth: 300,
-                    height: 'auto',
-                  }}
-                >
-                  <SongPromo song={song} onPlay={playSong} />
-                </SwiperSlide>
-              )
-            })}
+          {playlist.map((song) => {
+            return (
+              <SwiperSlide
+                key={song.id}
+                style={{
+                  width: '80vw',
+                  maxWidth: 300,
+                  height: 'auto',
+                }}
+              >
+                <SongPromo song={song} onPlay={playSong} />
+              </SwiperSlide>
+            )
+          })}
         </Swiper>
       </div>
 

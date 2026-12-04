@@ -734,3 +734,39 @@ export const songsAndAlbums: Record<string, Song> = {
     },
   },
 }
+
+// Order of the "This is OSIRIS DREAMS" playlist on Spotify
+// (https://open.spotify.com/playlist/4kdun6K9M85drTaCFFyRiF).
+// Used by the frontpage swiper and the on-site player.
+const playlistOrder: string[] = [
+  'smokescreen',
+  'dark-city',
+  'driving-alone',
+  'age-of-anomalies',
+  'the-encounter',
+  'biomechanoid-prototype',
+  'vortex-beach',
+  'hyper-dimensional-racing',
+  'ghost-pod',
+  'escape-from-cybergenix',
+  'interrupt-sequence',
+  '3-am-6502-debugging',
+  'emerging-sentience',
+  'hyper-probe',
+  'requiem-pro-phasmata',
+  'revelation-protocol',
+  'disassembly',
+  'light-cycle-arena',
+  'ghost-testimony',
+  'skiing-on-the-moon',
+  'sanctuary-cover-up',
+  'hyperspace-sunday-cruise',
+]
+
+// Songs missing from playlistOrder are appended at the end
+export const playlist: Song[] = [
+  ...playlistOrder.map((id) => songsAndAlbums[id]),
+  ...Object.values(songsAndAlbums).filter(
+    (song) => !playlistOrder.includes(song.id),
+  ),
+]

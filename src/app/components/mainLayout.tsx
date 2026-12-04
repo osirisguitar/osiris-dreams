@@ -5,7 +5,7 @@ import { Player } from './player'
 import { MadeByHumans } from './madeByHumans'
 import { useEffect, useMemo, useState } from 'react'
 import { PlayerContext } from './playerContext'
-import { songsAndAlbums } from '../data/songsAndAlbums'
+import { playlist } from '../data/songsAndAlbums'
 import { Song } from '../common/types'
 import { usePathname } from 'next/navigation'
 import { Inter } from 'next/font/google'
@@ -60,7 +60,7 @@ export const MainLayout = ({ children }: { children: React.ReactNode }) => {
                     <Player
                       play={song !== undefined}
                       song={song}
-                      playlist={Object.values(songsAndAlbums)}
+                      playlist={playlist}
                     />
                   )}
                 </div>
