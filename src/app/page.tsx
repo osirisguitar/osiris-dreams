@@ -56,7 +56,7 @@ export default function Home() {
         css='lg:pt-[50px]'
       />
 
-      <div className='font-[pocket-calculator] uppercase text-green-300 flex justify-center w-[90%] max-w-[800px] text-xl md:text-3xl'>
+      <div className='font-[pocket-calculator] uppercase text-green-300 flex flex-col items-center justify-center w-[90%] max-w-[800px] text-xl md:text-3xl'>
         <Link
           href='https://open.spotify.com/playlist/4kdun6K9M85drTaCFFyRiF'
           className='flex items-center min-w-0 break-words'
@@ -75,6 +75,23 @@ export default function Home() {
           <span className='min-w-0'>
             This is OSIRIS DREAMS - curated Spotify playlist
           </span>
+        </Link>
+        <Link
+          href='https://www.youtube.com/watch?v=jIb7yCIzHvE&list=PLQGymPL65lesEckXgmpJOpnH3jjmRmTa_'
+          className='flex items-center min-w-0 break-words'
+          target='_blank'
+          onClick={() => {
+            push(['trackEvent', 'service', 'youtube'])
+          }}
+        >
+          <Image
+            alt='youtube'
+            src={'/youtube-icon.svg'}
+            width={40}
+            height={40}
+            className='w-[40px] h-auto shrink-0 song-promo-service-icon mr-4'
+          />
+          <span className='min-w-0'>Start here - curated Youtube playlist</span>
         </Link>
       </div>
 
