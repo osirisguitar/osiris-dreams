@@ -43,6 +43,7 @@ export default function Home() {
             width={400}
             height={350}
             priority
+            loading='eager'
           />
         </Link>
       </div>

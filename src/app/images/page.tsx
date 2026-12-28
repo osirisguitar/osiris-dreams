@@ -17,6 +17,8 @@ export default function Images() {
             style={{ filter: 'drop-shadow(5px 5px 10px #000000)' }}
             width={500}
             height={200}
+            priority
+            loading='eager'
           />
         </Link>
       </div>
@@ -27,6 +29,19 @@ export default function Images() {
         assets must be approved.
       </div>
       <div className='mb-8 pb-8 grid text-center lg:max-w-5xl lg:w-full lg:mb-0 sm:grid-cols-1 lg:grid-cols-2 lg:text-left'>
+        <TextBox>
+          <Link href='/alterverse-album-cover.png' target='_blank'>
+            <Image
+              src='/alterverse-album-cover.png'
+              alt='OSIRIS DREAMS - Alterverse album cover'
+              className='drop-shadow-sm p-3 md:pt-3'
+              style={{ filter: 'drop-shadow(5px 5px 10px #000000)' }}
+              width={300}
+              height={300}
+            />
+          </Link>
+          Alterverse - album cover
+        </TextBox>
         <TextBox>
           <Link href='/the-encounter-album-cover.png' target='_blank'>
             <Image

@@ -16,6 +16,8 @@ export default function Bio() {
             style={{ filter: 'drop-shadow(5px 5px 10px #000000)' }}
             width={500}
             height={200}
+            priority
+            loading='eager'
           />
         </Link>
       </div>
